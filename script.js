@@ -153,7 +153,7 @@ if (host) {
 
 // Replace this placeholder with the shop's real WhatsApp number, international format without +.
 // Example: 989123456789
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '989136018981';
 const whatsappLink = document.getElementById('whatsappLink');
 if (whatsappLink && WHATSAPP_NUMBER) {
   whatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('سلام، برای محصولات و خدمات اسپرتی ماهان راهنمایی می‌خواستم.')}`;
