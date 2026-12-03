@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="اسپرتی ماهان؛ تجهیزات، لوازم جانبی و خدمات اسپرت خودرو. مشاهده محصولات و ثبت درخواست نصب.">
+  <title>اسپرتی ماهان | دنیای اسپرت خودرو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="اسپرتی ماهان">
+      <span class="brand-mark"><img src="assets/logo.png" alt="لوگوی اسپرتی ماهان"></span>
+      <span class="brand-copy"><strong>MAHAN<span> SPORT</span></strong><small>اسپرتی ماهان</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#top">خانه</a>
+      <a href="#products">محصولات</a>
+      <a href="#services">خدمات</a>
+      <a href="#gallery">نمونه‌کارها</a>
+      <a href="#contact">تماس با ما</a>
+    </nav>
+    <a class="header-cta" href="#contact">مشاوره و سفارش <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> دنیای تجهیزات و زیبایی خودرو</div>
+        <h1>خودروی تو،<br><em>امضای تو</em></h1>
+        <p>با تجهیزات اسپرت، نورپردازی و جزئیات حرفه‌ای، شخصیت متفاوتی به خودروی خودت بده.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">مشاهده محصولات <span>←</span></a>
+          <a class="btn btn-ghost" href="#services">آشنایی با خدمات</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>01</strong><span>انتخاب محصول</span></div>
+          <div><strong>02</strong><span>مشاوره تخصصی</span></div>
+          <div><strong>03</strong><span>نصب و اجرا</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="assets/hero-car.webp" alt="خودروی اسپرت برای معرفی فروشگاه اسپرتی ماهان" fetchpriority="high">
+        <div class="visual-ring ring-one"></div>
+        <div class="visual-ring ring-two"></div>
+        <div class="visual-label label-top">MAHAN / PERFORMANCE</div>
+        <div id="car-scene" aria-label="نمای سه‌بعدی خودرو"></div>
+        <div class="visual-caption"><span>3D EXPERIENCE</span><b>MOVE DIFFERENT.</b></div>
+        <div class="visual-chip"><span class="pulse"></span> طراحی برای مسیر تو</div>
+      </div>
+      <a class="scroll-hint" href="#products"><span></span> برای کشف بیشتر اسکرول کن</a>
+    </section>
+
+    <section class="ticker" aria-label="خدمات">
+      <div class="ticker-track"><span>نورپردازی خودرو</span><b>✳</b><span>تجهیزات اسپرت</span><b>✳</b><span>سیستم صوتی</span><b>✳</b><span>نصب تخصصی</span><b>✳</b><span>نورپردازی خودرو</span><b>✳</b><span>تجهیزات اسپرت</span><b>✳</b><span>سیستم صوتی</span><b>✳</b><span>نصب تخصصی</span><b>✳</b></div>
+    </section>
+
+    <section class="section-wrap section-block" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> انتخاب هوشمندانه</div><h2>محصولات <em>اسپرت</em></h2></div>
+        <p>برای شروع، دسته‌بندی موردنظرت را انتخاب کن و محصولات قابل ارائه را ببین.</p>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="all">همه محصولات</button>
+        <button class="filter" data-filter="lighting">هدلایت و روشنایی</button>
+        <button class="filter" data-filter="audio">سیستم صوتی</button>
+        <button class="filter" data-filter="interior">لوازم داخلی</button>
+        <button class="filter" data-filter="exterior">لوازم بدنه</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="lighting">
+          <div class="product-art"><img src="assets/headlight.webp" alt="هدلایت خودرو" loading="lazy"><span class="art-tag">HEADLIGHT</span></div>
+          <div class="product-info"><div><small>روشنایی خودرو</small><h3>هدلایت و کیت نور</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت هدلایت">↙</a></div>
+          <p>برای دید بهتر و ظاهر جذاب‌تر؛ مدل و سازگاری را استعلام کن.</p>
+        </article>
+        <article class="product-card" data-category="lighting">
+          <div class="product-art"><img src="assets/car-light.webp" alt="چراغ خودرو" loading="lazy"><span class="art-tag">CAR LIGHT</span></div>
+          <div class="product-info"><div><small>چراغ خودرو</small><h3>چراغ جلو و عقب</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت چراغ">↙</a></div>
+          <p>انتخاب چراغ متناسب با مدل خودرو و سلیقه شما.</p>
+        </article>
+        <article class="product-card" data-category="interior">
+          <div class="product-art"><img src="assets/car-monitor.webp" alt="مانیتور و نمایشگر خودرو" loading="lazy"><span class="art-tag">MONITOR</span></div>
+          <div class="product-info"><div><small>تجهیزات کابین</small><h3>مانیتور خودرو</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت مانیتور">↙</a></div>
+          <p>نمایشگر و تجهیزات چندرسانه‌ای متناسب با کابین خودرو.</p>
+        </article>
+        <article class="product-card" data-category="audio">
+          <div class="product-art"><img src="assets/car-audio.webp" alt="بلندگو و ساب‌ووفر خودرو" loading="lazy"><span class="art-tag">AUDIO</span></div>
+          <div class="product-info"><div><small>سیستم صوتی</small><h3>بلندگو و ساب‌ووفر</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت سیستم صوتی">↙</a></div>
+          <p>تجهیزات صوتی متناسب با خودرو و سلیقه شنیداری تو.</p>
+        </article>
+        <article class="product-card" data-category="exterior">
+          <div class="product-art"><img src="assets/sport-rim.webp" alt="رینگ اسپرت خودرو" loading="lazy"><span class="art-tag">SPORT RIM</span></div>
+          <div class="product-info"><div><small>ظاهر خودرو</small><h3>رینگ اسپرت</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت رینگ">↙</a></div>
+          <p>برای تکمیل ظاهر خودرو؛ سایز و سازگاری را بررسی کن.</p>
+        </article>
+        <article class="product-card" data-category="exterior">
+          <div class="product-art"><img src="assets/spoiler.webp" alt="اسپویلر خودرو" loading="lazy"><span class="art-tag">SPOILER</span></div>
+          <div class="product-info"><div><small>لوازم بدنه</small><h3>اسپویلر و قطعات ظاهری</h3></div><a href="#contact" class="round-arrow" aria-label="استعلام قیمت اسپویلر">↙</a></div>
+          <p>جزئیات ظاهری برای شخصی‌سازی نمای خودرو.</p>
+        </article>
+      </div>
+      <div class="notice-line"><span>●</span> قیمت و موجودی محصولات ممکن است تغییر کند؛ برای استعلام دقیق تماس بگیر.</div>
+    </section>
+
+    <section class="feature-band">
+      <div class="section-wrap feature-inner">
+        <div class="feature-copy"><div class="eyebrow"><i></i> تجربه متفاوت</div><h2>جزئیات کوچک،<br><em>تغییر بزرگ</em></h2><p>از انتخاب تجهیزات تا نصب و اجرا، برای هر خودرو می‌توان ترکیب مناسبی پیدا کرد.</p><a class="text-link" href="#contact">برای مشاوره با ما در ارتباط باش <span>←</span></a></div>
+        <div class="feature-orbit"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core"><span>MS</span><small>DRIVE YOUR STYLE</small></div><b class="orbit-note note-a">STYLE</b><b class="orbit-note note-b">DETAIL</b></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="services">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> فراتر از فروش</div><h2>خدمات <em>ما</em></h2></div>
+        <p>خدمات قابل ارائه را با توجه به نوع خودرو و تجهیزات موردنیاز هماهنگ کن.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div class="service-icon">✳</div><h3>نصب تجهیزات</h3><p>نصب لوازم جانبی و تجهیزات اسپرت با هماهنگی قبلی.</p><a href="#contact">درخواست نصب <b>←</b></a></article>
+        <article class="service-card"><span class="service-number">02</span><div class="service-icon">◉</div><h3>نورپردازی خودرو</h3><p>مشاوره انتخاب هدلایت و تجهیزات روشنایی متناسب با خودرو.</p><a href="#contact">مشاوره نور <b>←</b></a></article>
+        <article class="service-card"><span class="service-number">03</span><div class="service-icon">♫</div><h3>تجهیزات صوتی</h3><p>راهنمایی برای انتخاب و ارتقای سیستم صوتی خودرو.</p><a href="#contact">مشاوره صوتی <b>←</b></a></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block gallery-section" id="gallery">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> نتیجه کار</div><h2>گالری <em>نمونه‌کارها</em></h2></div>
+        <p>تصاویر واقعی پروژه‌ها و نصب‌های انجام‌شده را در این بخش قرار بده.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-tile gallery-main"><img src="assets/work-01.webp" alt="نمونه نصب هدلایت خودرو" loading="lazy"><figcaption><span>01 / HEADLIGHT</span><b>نمونه نصب هدلایت</b></figcaption></figure>
+        <figure class="gallery-tile"><img src="assets/work-02.jpg" alt="نمونه نصب سیستم صوتی خودرو" loading="lazy"><figcaption><span>02 / AUDIO</span><b>نمونه نصب سیستم صوتی</b></figcaption></figure>
+        <figure class="gallery-tile"><img src="assets/work-03.jpg" alt="نمونه تغییر ظاهر خودرو" loading="lazy"><figcaption><span>03 / CUSTOM</span><b>نمونه تغییر ظاهر خودرو</b></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><div class="eyebrow"><i></i> در ارتباط باش</div><h2>برای خودروی تو،<br><em>از همین‌جا شروع کنیم.</em></h2><p>برای استعلام قیمت، موجودی یا هماهنگی نصب با اسپرتی ماهان تماس بگیر.</p></div>
+        <div class="contact-panel">
+          <div class="contact-row"><span>تماس تلفنی</span><strong>شماره تماس را وارد کنید</strong></div>
+          <div class="contact-row"><span>واتساپ</span><strong>شماره واتساپ را وارد کنید</strong></div>
+          <div class="contact-row"><span>نشانی</span><strong>آدرس مغازه را وارد کنید</strong></div>
+          <a class="btn btn-primary btn-wide" id="whatsappLink" href="https://wa.me/" target="_blank" rel="noopener">ثبت درخواست در واتساپ <span>↙</span></a>
+          <small class="form-note">اطلاعات تماس نمونه است و پیش از انتشار باید تکمیل شود.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="#top"><span class="brand-mark"><img src="assets/logo.png" alt="لوگوی اسپرتی ماهان"></span><span class="brand-copy"><strong>MAHAN<span> SPORT</span></strong><small>اسپرتی ماهان</small></span></a>
+    <p>تجهیزات، زیبایی و تجربه‌ای متفاوت برای خودرو</p>
+    <a href="#top" class="back-top">بازگشت به بالا ↑</a>
+    <small class="copyright">© <span id="year"></span> اسپرتی ماهان</small>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
